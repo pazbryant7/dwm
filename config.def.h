@@ -33,8 +33,6 @@ static char *colors[][3] = {
 };
 
 static const char *const autostart[] = {
-    "mpd",
-    NULL,
     "dunst",
     NULL,
     "picom",
@@ -74,7 +72,6 @@ static const Rule rules[] = {
     {"calibre", NULL, NULL, 1 << 4, 0, -1},
     {"zathura", NULL, NULL, 1 << 6, 0, -1},
     {"qBittorrent", NULL, NULL, 1 << 5, 0, -1},
-    {"st-256color", NULL, "ncmpcpp", 0, -1, -1},
     {"st-256color", NULL, "bitwarden", 0, 0, -1},
     {"st-256color", NULL, "translate", 0, -1, -1},
     {"st-256color", NULL, "Calculator", 0, -1, -1},
@@ -168,7 +165,6 @@ static const Key keys[] = {
     {MODKEY | ShiftMask, XK_t, spawn, SHCMD("~/bin/wm/transl en:es")},
 
     /* --- Media & Recording --- */
-    {MODKEY, XK_m, spawn, SHCMD("st -t ncmpcpp -e ncmpcpp")},
     {MODKEY | ShiftMask, XK_r, spawn, SHCMD("~/bin/wm/recording")},
 
     {MODKEY, XF86XK_Tools, spawn, SHCMD("~/bin/wm/take-screenshots -m menu")},
